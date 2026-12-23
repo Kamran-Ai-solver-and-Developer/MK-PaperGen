@@ -1,9 +1,9 @@
 {
   "app": "ExamORA",
-  "catalog_version": 2,
-  "updated_at": "2026-12-23T23:41:00.474304",
+  "catalog_version": 3,
+  "updated_at": "2026-12-23T23:42:14.153450",
   "support_email": "mtechsolutionsmk@gmail.com",
-  "notice_body": "Welcome to ExamORA!\n\n• Select any Class, Subject, and Chapters to build clean Board-pattern PDFs in minutes.\n• Supports Urdu (RTL), Quranic Arabic, Math Equations (بٹا), and 2-Page BISE OMR Bubble Sheets.\n• Use the Feedback option in the sidebar to request new classes or chapters!hiygutuy",
+  "notice_body": "Welcome to ExamORA!\n\n• Select any Class, Subject, and Chapters to build clean Board-pattern PDFs in minutes.\n• Supports Urdu (RTL), Quranic Arabic, Math Equations (بٹا), and 2-Page BISE OMR Bubble Sheets.\n• Use the Feedback option in the sidebar to request new classes or chapters!hiygutuy hiuhi",
   "classes": [
     {
       "name": "9th Class",
