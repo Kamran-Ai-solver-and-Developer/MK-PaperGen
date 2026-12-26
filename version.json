@@ -1,1 +1,13 @@
-{"latest_version":"1.0.0","latest_build":1,"force_update":false,"catalog_version":3,"notice_id":"notice_1798051341180","notice_title":"ExamORA Live Notice","notice_body":"Welcome to ExamORA!\n\n• Select any Class, Subject, and Chapters to build clean Board-pattern PDFs in minutes.\n• Supports Urdu (RTL), Quranic Arabic, Math Equations (بٹا), and 2-Page BISE OMR Bubble Sheets.\n• Use the Feedback option in the sidebar to request new classes or chapters!hiygutuy hiuhi","notice_cta_label":"","notice_cta_url":""}
+{
+  "latest_version": "1.0.0",
+  "latest_build": 1,
+  "min_build": 1,
+  "force_update": false,
+  "catalog_version": 297,
+  "notes": "Initial release of Alpha PaperCraft with 24,250+ questions, crisp Math/Physics rendering, and 2-Page BISE OMR sheets.",
+  "notice_id": "alpha_welcome_v1",
+  "notice_title": "Alpha PaperCraft Live Notice",
+  "notice_body": "Welcome to Alpha PaperCraft!\n\n• Select any Class, Subject, and Chapters to build clean Board-pattern PDFs in minutes.\n• Supports Urdu (RTL), Quranic Arabic, Math Equations (بٹا), and 2-Page BISE OMR Bubble Sheets.\n• Use Feedback in the sidebar to request new classes or chapters!",
+  "notice_cta_label": "",
+  "notice_cta_url": ""
+}
